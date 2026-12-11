@@ -1,0 +1,6 @@
+{
+  "name": "Dice Roller",
+  "description": "A clean single-screen Android Dice Roller app built with Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

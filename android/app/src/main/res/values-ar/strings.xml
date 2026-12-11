@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">التذكير الذكي</string>
+    <string name="add_reminder">إضافة تذكير</string>
+    <string name="reminder_title">عنوان التذكير</string>
+    <string name="reminder_time">الوقت</string>
+    <string name="time_hint">HH:MM</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="empty_title">لا توجد تذكيرات بعد</string>
+    <string name="empty_subtitle">اضغط + لإضافة تذكير جديد</string>
+    <string name="title_required">يرجى إدخال عنوان التذكير</string>
+    <string name="time_invalid">أدخل الوقت بصيغة HH:MM (مثل 09:00)</string>
+    <string name="enable_notifications">تفعيل الإشعارات</string>
+    <string name="notification_channel_name">التذكيرات</string>
+    <string name="notification_channel_description">تنبيهات التذكيرات المجدولة</string>
+    <string name="notification_title_format">تذكير: %1$s</string>
+    <string name="notification_text">حان وقت التذكير</string>
+</resources>
