@@ -16,7 +16,7 @@ jobs:
       uses: actions/setup-java@v4
       with:
         distribution: 'zulu'
-        java-version: '17'
+        java-version: '21'
 
     - name: Install dependencies
       run: npm install --legacy-peer-deps
@@ -30,11 +30,10 @@ jobs:
     - name: Rename dist to www for Capacitor
       run: if [ -d "dist" ]; then mv dist www; elif [ -d "build" ]; then mv build www; fi
 
-    # --- السحر كله هنا ---
-    - name: Create capacitor config
+    - name: Create capacitor config safely
       run: |
+        rm -f capacitor.config.ts
         echo '{"appId": "com.smartreminder.app", "appName": "SmartReminder", "webDir": "www"}' > capacitor.config.json
-    # --------------------
 
     - name: Remove broken Android folder
       run: rm -rf android
