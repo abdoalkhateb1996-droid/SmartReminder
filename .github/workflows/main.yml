@@ -30,13 +30,15 @@ jobs:
     - name: Rename dist to www for Capacitor
       run: if [ -d "dist" ]; then mv dist www; elif [ -d "build" ]; then mv build www; fi
 
+    - name: Add Android Platform
+      run: npx cap add android || true
+
     - name: Sync Capacitor
       run: npx cap sync android
 
     - name: Build Android APK
       run: |
         cd android
-        gradle wrapper
         chmod +x gradlew
         ./gradlew assembleDebug
 
