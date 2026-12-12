@@ -30,8 +30,13 @@ jobs:
     - name: Rename dist to www for Capacitor
       run: if [ -d "dist" ]; then mv dist www; elif [ -d "build" ]; then mv build www; fi
 
-    - name: Add Android Platform
-      run: npx cap add android || true
+    # --- الحل النهائي هنا ---
+    - name: Remove broken Android folder
+      run: rm -rf android
+
+    - name: Add Android Platform fresh
+      run: npx cap add android
+    # -----------------------
 
     - name: Sync Capacitor
       run: npx cap sync android
